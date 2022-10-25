@@ -28,3 +28,6 @@ Volgens de extensie van lighthouse heeft de website van de Vervoerregio Amsterda
 ***
 
 ## De handmatige test
+Voor de handmatige test heb ik een andere website gekozen aangezien de website van Vervoerregio Amsterdam al heel goed was. Daarom heb ik een andere website gekozen die wat minder goed toegankelijk is.
+
+### Navigeren met toetsenbord
