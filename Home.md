@@ -12,5 +12,19 @@ Volgens de extensie van lighthouse heeft de website van de Vervoerregio Amsterda
 
 ***
 
-## De problemen uitgelegd:
-* 
+### De problemen uitgelegd:
+* De namen van de aria labels geven geen duidelijk verschil aan in de verschillende is geen duidelijk verschil in de aria labels, daardoor noemt de voorlees software waarschijnlijk verschillende aria labels bij de zelfde naam.
+* De linkjes hebben geen duidelijke naam, hiermee wordt bedoelt dat als een voorlees software de pagina gaat voorlezen dat zodra die bij een link aankomt die heel onduidelijke informatie gaat geven.
+* De heading elementen staan niet op de juiste volgorde, en worden niet gebruikt zoals het hoort. Zo worden er h5 en h6 verkeerd om gebruikt en kan je beter op een andere manier de kopjes gebruiken zodat het duidelijker is.
+
+### De problemen oplossen:
+* Je zou dit kunnen oplossen door bijvoorbeeld heel duidelijk aan te geven waar je bent en wat het doet zoals in dit voorbeeld 
+  ```css 
+  aria-label="Dit is het menu knopje, klik voor het menu"
+  ```
+* Om een duidelijkere naam aan een link te kunnen geven moet je een alt toevoegen waarin duidelijk staat wat er gaat gebeuren en wat het is waar die link voor staat.
+* Wat je hiervoor zou kunnen doen is in plaats van H6 of H5 te gebruiken een aparte class kunnen maken voor de teksten die je groter wilt zodat het normaal wordt gelezen en het duidelijker is om aan te geven.
+
+***
+
+## De handmatige test
