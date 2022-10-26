@@ -34,3 +34,7 @@ Voor de handmatige test heb ik een andere website gekozen aangezien de website v
 Bij sommige elementen wordt het niet duidelijk gemaakt wat er wordt geselecteerd, hierdoor is het lastig te zien waar je je nou precies op de pagina bevind. Verder werkt het wel goed met het gebruiken van tab om naar het volgende element te gaan en vervolgens met enter ook de pagina te bezoeken.
 
 ### De pagina beluisteren met screenreaders
+
+### Testen op interactieve elementen 
+
+### Headings en landmarks testen
