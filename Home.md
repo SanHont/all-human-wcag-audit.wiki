@@ -34,7 +34,14 @@ Voor de handmatige test heb ik een andere website gekozen aangezien de website v
 Bij sommige elementen wordt het niet duidelijk gemaakt wat er wordt geselecteerd, hierdoor is het lastig te zien waar je je nou precies op de pagina bevind. Verder werkt het wel goed met het gebruiken van tab om naar het volgende element te gaan en vervolgens met enter ook de pagina te bezoeken.
 
 ### De pagina beluisteren met screenreaders
+Tijdens het doorgaan van de pagina met een screenreader merkte ik dat het eigenlijk best onduidelijk was aangegeven wat wat allemaal is. Zo werden bijvoorbeeld sommige delen niet benoemd of hoor je alleen dat het een `link` element is. 
 
 ### Testen op interactieve elementen 
+Er zijn best veel niet-interactieve elementen, de menubalk werkt bijvoorbeeld prima. Maar er zijn ook bepaalde onderdelen die je wel met de muis kan gebruiken of die je kunt lezen maar die niet naar boven komen met een screenreader.
 
 ### Headings en landmarks testen
+De site is niet lekker opgebouwd, alles staat in een main div. Er wordt dus geen gebruikt gemaakt van articles. Het is opgebouwd uit een header, main en footer.
+
+Er wordt ook gebruikt gemaakt van h1 en h5, het is dus duidelijk wat belangrijk is en wat zij willen laten zien aan de bezoeker. Maar met een screenreader is moeilijk om door de pagina heen te gaan omdat je eigenlijk alleen een header, main en footer hebt.
+
+## Conclusie
