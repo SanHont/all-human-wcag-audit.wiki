@@ -20,7 +20,7 @@ Volgens de extensie van lighthouse heeft de website van de Vervoerregio Amsterda
 ### De problemen oplossen:
 * Je zou dit kunnen oplossen door bijvoorbeeld heel duidelijk aan te geven waar je bent en wat het doet zoals in dit voorbeeld 
   ```css 
-  aria-label="Dit is het menu knopje, klik voor het menu"
+  aria-label="Open navigatie"
   ```
 * Om een duidelijkere naam aan een link te kunnen geven moet je een alt toevoegen waarin duidelijk staat wat er gaat gebeuren en wat het is waar die link voor staat.
 * Wat je hiervoor zou kunnen doen is in plaats van H6 of H5 te gebruiken een aparte class kunnen maken voor de teksten die je groter wilt zodat het normaal wordt gelezen en het duidelijker is om aan te geven.
