@@ -45,7 +45,4 @@ De site is niet lekker opgebouwd, alles staat in een main div. Er wordt dus geen
 Er wordt ook gebruikt gemaakt van h1 en h5, het is dus duidelijk wat belangrijk is en wat zij willen laten zien aan de bezoeker. Maar met een screenreader is moeilijk om door de pagina heen te gaan omdat je eigenlijk alleen een header, main en footer hebt.
 
 ## Conclusie
-Een score van 95% is een hoge score die je kunt krijgen voor toegankelijkheid, iemand 
-Met een score van 95% is veel te verbeteren op deze site voor toegankelijkheid, iemand die geen muis kan bedienen zal niet door de website heen kunnen. Doordat er geen goede alt attributes zijn is het erg vervelend dat de screenreader hele broncode van de img voor gaat lezen.
-
-Het is dus in het algemeen lastig om door de website heen te gaan, omdat het niet goed is opgebouwd.
+Een score van 95% is een hoge score die je kunt krijgen voor toegankelijkheid, iemand die moeite heeft met het bedienen van een muis zal ook wel moeite hebben om door deze site heen te komen. Doordat er niet hele goede namen zijn gegeven aan de verschillende linkjes is het vervelend om naar de screenreader te luisteren. Het is dus op zich wel een goede website maar heeft nog wel wat extra aandacht nodig.
