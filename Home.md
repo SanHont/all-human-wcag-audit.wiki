@@ -22,13 +22,13 @@ Volgens de extensie van lighthouse heeft de website van de Vervoerregio Amsterda
   ```css 
   aria-label="Open navigatie"
   ```
-* Om een duidelijkere naam aan een link te kunnen geven moet je een alt toevoegen waarin duidelijk staat wat er gaat gebeuren en wat het is waar die link voor staat.
+* Om een duidelijkere naam aan een link te kunnen geven moet je een aria label toevoegen waarin duidelijk staat wat er gaat gebeuren en wat het is waar die link voor staat.
 * Wat je hiervoor zou kunnen doen is in plaats van H6 of H5 te gebruiken een aparte class kunnen maken voor de teksten die je groter wilt zodat het normaal wordt gelezen en het duidelijker is om aan te geven.
 
 ***
 
 ## De handmatige test
-Voor de handmatige test heb ik een andere website gekozen aangezien de website van Vervoerregio Amsterdam al heel goed was. Daarom heb ik een andere website gekozen die wat minder goed toegankelijk is.
+Voor de handmatige test heb ik een andere website gekozen aangezien de website van Vervoerregio Amsterdam al heel goed was. Daarom heb ik een andere website gekozen die wat minder goed toegankelijk is deze website was die van Walibi.
 
 ### Navigeren met toetsenbord
 Bij sommige elementen wordt het niet duidelijk gemaakt wat er wordt geselecteerd, hierdoor is het lastig te zien waar je je nou precies op de pagina bevind. Verder werkt het wel goed met het gebruiken van tab om naar het volgende element te gaan en vervolgens met enter ook de pagina te bezoeken.
